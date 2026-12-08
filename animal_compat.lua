@@ -1,5 +1,6 @@
 -- Animal emote compatibility data ported from rpemotes-reborn
 -- (https://github.com/alberttheprince/rpemotes-reborn), licensed GPL-3.0.
+-- Modified: 2026-12-08 (adapted from shared/ModelCompat.lua and exposed via exports).
 
 local CompatGroup = {
     DOG = 'Dog',
