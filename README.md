@@ -6,13 +6,16 @@ emote compatibility (`animal_compat.lua`).
 
 ## Install
 
-1. Download this repository and place the folder in your `resources` as
-   `val-emotes-data`.
-2. In `server.cfg`, start it before `val-emotes`:
+1. Click **Code → Download ZIP** (or `git clone https://github.com/MrEvilGamer/val-emotes-data.git`).
+2. Extract it into your server's `resources/` directory and **rename the folder**
+   from `val-emotes-data-master` to **`val-emotes-data`** (make sure `fxmanifest.lua`,
+   `emotes.lua`, `previews/`, and `stream/` are directly inside `resources/val-emotes-data/`).
+3. In `server.cfg`, start it **before** `val-emotes`:
    ```cfg
    ensure val-emotes-data
    ensure val-emotes
    ```
+4. Run `refresh` and restart your server.
 
 ## Exports
 

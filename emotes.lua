@@ -1924,5 +1924,8 @@ end)
 
 exports('GetPreviewBase', function()
   local res = GetCurrentResourceName()
-  return ('https://cfx-nui-%s/previews/hd/'):format(res), ('https://cfx-nui-%s/previews/'):format(res)
+  return {
+    hd = ('https://cfx-nui-%s/previews/hd/'):format(res),
+    legacy = ('https://cfx-nui-%s/previews/'):format(res),
+  }
 end)
