@@ -17,11 +17,6 @@ client_scripts {
   'animal_compat.lua',
 }
 
-escrow_ignore {
-  'emotes.lua',
-  'animal_compat.lua',
-}
-
 data_file 'DLC_ITYP_REQUEST' 'stream/[Props]/Brummiee/brummie_props.ytyp'
 data_file 'DLC_ITYP_REQUEST' 'stream/[Props]/BzzziProps/bzzz_camp_props.ytyp'
 data_file 'DLC_ITYP_REQUEST' 'stream/[Props]/BzzziProps/bzzz_murderpack.ytyp'
